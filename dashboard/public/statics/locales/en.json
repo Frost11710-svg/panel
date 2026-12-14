@@ -49,10 +49,10 @@
       "year": "Yearly"
     }
   },
-  "pasarguard": "PasarGuard",
+  "pasarguard": "Frost",
   "dashboard": "Dashboard",
   "master": "Overall",
-  "dashboardDescription": "PasarGuard Management Dashboard",
+  "dashboardDescription": "Frost Management Dashboard",
   "default": "Default",
   "unlimited": "Unlimited",
   "active": "active",
