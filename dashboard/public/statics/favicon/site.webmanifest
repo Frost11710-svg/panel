@@ -1,6 +1,7 @@
+
 {
-  "name": "",
-  "short_name": "",
+  "name": "Frost",
+  "short_name": "Frost",
   "icons": [
     {
       "src": "/statics/favicon/logo-pwa.png",
