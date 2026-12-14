@@ -7,7 +7,7 @@
   </a>
 </p>
 
-<h1 align="center">🛡️ PasarGuard</h1>
+<h1 align="center">🛡️ Frost</h1>
 
 <p align="center">
     <strong>Unified & Censorship-Resistant Proxy Management Solution</strong>
@@ -59,7 +59,7 @@
 > **Quick Navigation** - Jump to any section below
 
 -   [📖 Overview](#-overview)
-    -   [🤔 Why using PasarGuard?](#-why-using-pasarguard)
+    -   [🤔 Why using Frost?](#-why-using-Frost)
         -   [✨ Features](#-features)
 -   [🚀 Installation guide](#-installation-guide)
 -   [📚 Documentation](#-documentation)
@@ -69,17 +69,17 @@
 
 # 📖 Overview
 
-> **What is PasarGuard?**
+> **What is Frost?**
 
-PasarGuard is a powerful proxy management tool that offers an intuitive and efficient interface for handling hundreds of proxy accounts. Built with Python and React.js it combines performance, scalability, and ease of use to simplify large-scale proxy management. It supports both [Xray-core](https://github.com/XTLS/Xray-core) and [WireGuard](https://www.wireguard.com/) for maximum performance.
+Frost is a powerful proxy management tool that offers an intuitive and efficient interface for handling hundreds of proxy accounts. Built with Python and React.js it combines performance, scalability, and ease of use to simplify large-scale proxy management. It supports both [Xray-core](https://github.com/XTLS/Xray-core) and [WireGuard](https://www.wireguard.com/) for maximum performance.
 
 ---
 
-## 🤔 Why using PasarGuard?
+## 🤔 Why using Frost?
 
 > **Simple, Powerful, Reliable**
 
-PasarGuard is a user-friendly, feature-rich, and reliable proxy management tool. It allows you to create and manage multiple proxies for your users without the need for complex configuration. With its built-in web interface, you can easily monitor activity, modify settings, and control user access limits — all from one convenient dashboard.
+Frost is a user-friendly, feature-rich, and reliable proxy management tool. It allows you to create and manage multiple proxies for your users without the need for complex configuration. With its built-in web interface, you can easily monitor activity, modify settings, and control user access limits — all from one convenient dashboard.
 
 ---
 
@@ -122,7 +122,7 @@ PasarGuard is a user-friendly, feature-rich, and reliable proxy management tool.
 
 # 🚀 Installation guide
 
-> **Quick Start** - Get PasarGuard running in minutes
+> **Quick Start** - Get Frost running in minutes
 
 ### For a quick setup, use the following commands based on your preferred database.
 
